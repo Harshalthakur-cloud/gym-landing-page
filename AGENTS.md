@@ -1,0 +1,1 @@
+Keep this independent portfolio concept local. Preserve noindex and the unofficial disclosure. Never invent reviews or branch details. Keep contacts in src/config. Run lint, build and browser tests after UI changes.
